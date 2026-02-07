@@ -19,7 +19,7 @@ const app = initializeApp(firebaseConfig);
 const analytics = getAnalytics(app);
 
 // Initialize Cloud Functions and export it
-export const functions = getFunctions(app, "us-central1");
+export const functions = getFunctions(app, "europe-west9");
 
 // Initialize Auth and Firestore
 export const auth = getAuth(app);
