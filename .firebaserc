@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "church-booster-ai"
+  },
+  "targets": {
+    "church-booster-ai": {
+      "hosting": {
+        "church-booster-ai": [
+          "church-booster-ai"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
